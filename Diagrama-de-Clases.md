@@ -1,1 +1,1 @@
-sdadaw
+![](https://github.com/LudwinRamosBriceno/MathSocket/blob/main/UML%20Proyecto.png)
