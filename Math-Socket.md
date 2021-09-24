@@ -8,4 +8,4 @@ Este tipo de casillas son las más comunes en el tablero, y la idea es poder pon
 Esta casilla permite avanzar al jugador una determinada cantidad de casillas hacia adelante en el tablero. La cantidad de casillas a avanzar será aleatoria, pero estará en un rango de 1 a 3. Esto significa que no se puede avanzar menos de una casilla y más de tres.
 
 ## Casilla Trampa
-Esta casilla funciona igual que la casilla de túnel, pero en lugar de avanzar hacia adelante, se mueve hacia atrás.
+Esta casilla funciona igual que la casilla de túnel, pero en lugar de avanzar hacia adelante, esta retrocede ciertas posiciones.
